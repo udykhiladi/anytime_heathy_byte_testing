@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANYTIME Health Bite - Antigravity</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+</head>
+<body>
+
+    <div id="scene">
+        <!-- Static/Floating Area for messaging -->
+        <div class="message-container">
+            <h1 id="main-msg">Gravity pulls heavy breakfasts down.</h1>
+            <h2 id="sub-msg">ANYTIME stays light.</h2>
+        </div>
+
+        <!-- The Product (Will be stabilized in JS) -->
+        <div class="physics-entity product" data-type="product">
+            <div class="product-inner">
+                <div class="logo">ANYTIME</div>
+                <div class="subtitle">Health Bite</div>
+            </div>
+        </div>
+
+        <!-- Heavy Breakfast Items (Will fall) -->
+        <div class="physics-entity heavy" data-type="heavy" data-label="Pancakes">🥞</div>
+        <div class="physics-entity heavy" data-type="heavy" data-label="Bacon">🥓</div>
+        <div class="physics-entity heavy" data-type="heavy" data-label="Cereal">🥣</div>
+        <div class="physics-entity heavy" data-type="heavy" data-label="Coffee">☕</div>
+        <div class="physics-entity heavy" data-type="heavy" data-label="Donut">🍩</div>
+        <div class="physics-entity heavy" data-type="heavy" data-label="Toast">🍞</div>
+        <div class="physics-entity heavy" data-type="heavy" data-label="Croissant">🥐</div>
+        <div class="physics-entity heavy" data-type="heavy" data-label="Eggs">🍳</div>
+        <div class="physics-entity heavy" data-type="heavy" data-label="Waffles">🧇</div>
+        <div class="physics-entity heavy" data-type="heavy" data-label="Muffin">🧁</div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
